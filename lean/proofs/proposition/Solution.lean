@@ -8149,7 +8149,7 @@ lemma extract2_1_M2_mod9 :
 
 /-! Step 5: Main theorem for 12 * n + 11 -/
 
-theorem wishpool_solution_560C :
+lemma Akps3_12n_add_11_dvd_81 :
     ∀ n : ℕ, (81 : ℤ) ∣ (Akps 3).coeff (12 * n + 11) := by
   intro n
   have h0 : psMod 27 (extract2 1 (extract2 1 e2Series)) 0 := by
@@ -8182,7 +8182,7 @@ theorem wishpool_solution_560C :
 
 theorem wishpool_solution : wishpool_target_prop := by
   intro n
-  have h81 := wishpool_solution_560C n
+  have h81 := Akps3_12n_add_11_dvd_81 n
   have hcoeff : (Akps 3).coeff (12 * n + 11) = (YaqubiMirzavaziri64aSecond.A 3 (12 * n + 11) : ℤ) := by
     unfold Akps YaqubiMirzavaziri64aSecond.A
     rw [PowerSeries.coeff_mk]
